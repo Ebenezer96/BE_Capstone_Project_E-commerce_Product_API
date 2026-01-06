@@ -9,7 +9,6 @@ db.sqlite3
 *.log
 
 # Environment variables
-.env
 
 # Virtual environment
 venv/
@@ -19,3 +18,9 @@ env/
 # OS files
 .DS_Store
 Thumbs.db
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+branch_structure.json
+config.bat
+node_modules
